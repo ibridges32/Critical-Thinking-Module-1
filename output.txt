@@ -1,0 +1,32 @@
+--- Initial Account ---
+First Name: Issiah
+Last Name: Bridges
+Account ID: 12345
+Balance: $0.00
+Interest Rate: 1.50%
+
+--- Deposit ---
+Deposited: $500.00
+First Name: Issiah
+Last Name: Bridges
+Account ID: 12345
+Balance: $500.00
+Interest Rate: 1.50%
+
+--- Withdrawal ---
+Withdrew: $150.00
+First Name: Issiah
+Last Name: Bridges
+Account ID: 12345
+Balance: $350.00
+Interest Rate: 1.50%
+
+--- Overdraft Withdrawal ---
+Withdrew: $400.00
+Withdrew: $30.00
+Overdraft fee of $30.00 charged. Your balance is negative.
+First Name: Issiah
+Last Name: Bridges
+Account ID: 12345
+Balance: $-80.00
+Interest Rate: 1.50%
